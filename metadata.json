@@ -1,0 +1,7 @@
+{
+  "name": "AgriWater-Iberia",
+  "description": "Smart irrigation and soil monitoring platform for the Iberian Peninsula.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

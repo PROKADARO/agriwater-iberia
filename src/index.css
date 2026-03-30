@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-700: #2E7D32;
+  --color-sky-600: #0288D1;
+  --color-earth-800: #5D4037;
+  --color-glass: rgba(255, 255, 255, 0.1);
+  --color-glass-border: rgba(255, 255, 255, 0.2);
+}
+
+@layer utilities {
+  .glass {
+    background: var(--color-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-glass-border);
+  }
+  
+  .glass-dark {
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+body {
+  @apply bg-[#f8f9fa] text-slate-900 font-sans antialiased;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(46, 125, 50, 0.05) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(2, 136, 209, 0.05) 0px, transparent 50%);
+}
